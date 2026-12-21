@@ -1,6 +1,6 @@
 # ASCII Game (nome provisório)
 
-Jogo **3D** de navegador renderizado em **ASCII art de alta resolução**: a cena é renderizada em 3D e um shader converte a imagem em caracteres coloridos. Tema medieval sombrio, puxado pra Souls-like.
+Jogo **3D** de navegador renderizado em **ASCII art de alta resolução**: a cena é renderizada em 3D e um shader converte a imagem em caracteres coloridos. Tema medieval sombrio; gênero e gameplay ainda em aberto.
 Projeto pessoal do Râmer, feito por gosto e pra aprender TypeScript. A maior parte do código fica com o Claude, e o Râmer revisa cada task.
 
 ## Idiomas

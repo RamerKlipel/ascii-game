@@ -2,9 +2,9 @@
 
 ## Gênero e tema
 
-- Medieval, sombrio. Puxado pra Souls-like: combate em terceira pessoa, mundo pra explorar.
+- Medieval, sombrio.
+- **Gênero e gameplay em aberto.** Não é pra ser Souls-like. Decidir quando o protótipo estiver jogável; até lá, não sugerir mecânicas de um gênero específico como se já estivessem decididas.
 - **Nada linear**, e nada de jogo de fazendinha.
-- O gênero exato ainda está em aberto: decidir quando o protótipo estiver jogável.
 
 ## Visual
 
