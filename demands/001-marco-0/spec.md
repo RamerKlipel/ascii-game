@@ -1,6 +1,6 @@
 # 001 — Marco 0 (no ar): spec
 
-**Status da demanda:** aprovada
+**Status da demanda:** concluída
 **Branch:** demand/001-marco-0
 
 ## Objetivo
@@ -84,11 +84,11 @@ Se qualquer passo do `build` falhar, nada é publicado, e a versão anterior con
 
 ## Critérios de aceite
 
-- [ ] `npm ci && npm run dev` abre um cubo iluminado girando, que ocupa a janela e se ajusta ao redimensionar.
-- [ ] `npm run lint`, `npm run format:check` e `npm run build` passam sem erros nem avisos.
-- [ ] `npm run preview` serve o build em `/ascii-game/` com o cubo aparecendo, sem 404 no console.
-- [ ] `package-lock.json` commitado, com `typescript` em 6.0.x.
-- [ ] Depois do merge na `main`, o workflow fica verde na aba Actions.
-- [ ] `https://ramerklipel.github.io/ascii-game/` mostra o cubo girando.
-- [ ] `assets/CREDITS.md` existe.
-- [ ] `knowledge/milestones.md` marca o Marco 0 como concluído, e `knowledge/stack.md` registra o TypeScript 6.0 e o motivo.
+- [x] `npm ci && npm run dev` abre um cubo iluminado girando, que ocupa a janela e se ajusta ao redimensionar.
+- [x] `npm run lint`, `npm run format:check` e `npm run build` passam sem erros nem avisos.
+- [x] `npm run preview` serve o build em `/ascii-game/` com o cubo aparecendo, sem 404 no console.
+- [x] `package-lock.json` commitado, com `typescript` em 6.0.x.
+- [x] Depois do merge na `main`, o workflow fica verde na aba Actions.
+- [x] `https://ramerklipel.github.io/ascii-game/` mostra o cubo girando.
+- [x] `assets/CREDITS.md` existe.
+- [x] `knowledge/milestones.md` marca o Marco 0 como concluído, e `knowledge/stack.md` registra o TypeScript 6.0 e o motivo.

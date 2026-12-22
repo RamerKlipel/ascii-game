@@ -1,6 +1,6 @@
 # Marcos
 
-## Marco 0 — No ar (próximo)
+## Marco 0 — No ar (concluído em 2026-12-21)
 
 - Vite + TypeScript + Three.js, com Prettier e ESLint.
 - Um cubo 3D girando na tela. **Ainda sem shader ASCII.**
@@ -8,7 +8,7 @@
 - `.gitignore` cobrindo `node_modules`, `dist` e `.env*`.
 - `assets/CREDITS.md` criado.
 
-## Marco 1 — Pipeline completo
+## Marco 1 — Pipeline completo (próximo)
 
 - Cena 3D simples: chão, alguns pilares, uma tocha.
 - Personagem placeholder (cápsula) andando com WASD, câmera em terceira pessoa.

@@ -3,6 +3,7 @@
 ## Agora
 
 - **TypeScript** (strict) + **Vite**.
+- TypeScript travado em **6.0** (`~6.0.3`): o `typescript-eslint` ainda não aceita a 7. Não atualizar, mesmo que o `npm` sugira.
 - **Three.js** pra base 3D. O renderizador ASCII é nosso.
 - Arquivos estáticos: o jogo roda inteiro no navegador do jogador.
 - Assets iniciais: pacotes gratuitos CC0 low-poly (Kenney, Quaternius) em glTF.
