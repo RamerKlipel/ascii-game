@@ -6,7 +6,7 @@ Status: `pendente` | `em andamento` | `em revisão` | `feita`
 | Task | Descrição | Arquivos prováveis | Status | Commit |
 |---|---|---|---|---|
 | T1 | Esqueleto Vite + TypeScript, ainda sem Three.js | `package.json`, `package-lock.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `.nvmrc`, `src/main.ts` | feita | `84dc246` |
-| T2 | Cena Three.js com o cubo girando | `package.json`, `package-lock.json`, `src/main.ts`, `vite.config.ts` | feita | |
+| T2 | Cena Three.js com o cubo girando | `package.json`, `package-lock.json`, `src/main.ts`, `vite.config.ts` | feita | `a321bcb` |
 | T3 | ESLint + Prettier | `package.json`, `package-lock.json`, `eslint.config.js`, `.prettierrc`, `.prettierignore`, arquivos reformatados | pendente | |
 | T4 | Workflow de deploy no Pages + `assets/CREDITS.md` | `.github/workflows/deploy.yml`, `assets/CREDITS.md` | pendente | |
 
@@ -45,13 +45,13 @@ Os detalhes de cada arquivo estão na spec (`spec.md`, seção "Como vai funcion
 Pedido como "fecha a demanda 001". Feito numa sessão própria, depois que T1 a T4 estiverem `feita`:
 
 1. Conferir os critérios de aceite da spec que dão pra conferir localmente.
-2. **Pedir ao Râmer autorização** pra fazer o merge e o push. Merge da `demand/001-marco-0` na `main`, sem squash, pra manter um commit por task, e depois `git push`.
+2. **Pedir ao Râmer autorização** pra fazer o merge e o push. Merge da `demand/001-marco-0` na `main`, sem squash, pra manter os commits de cada task (os hashes anotados continuam válidos), e depois `git push`.
 3. Acompanhar o workflow (`gh run watch`) e abrir `https://ramerklipel.github.io/ascii-game/`. Se falhar, investigar e mostrar ao Râmer antes de corrigir.
 4. Atualizar `knowledge/milestones.md` (Marco 0 concluído) e `knowledge/stack.md` (TypeScript travado em 6.0 porque o `typescript-eslint` ainda não aceita a 7), marcar os critérios da spec e mudar o status da spec pra `concluída`. Tudo num commit `docs: close demand 001` na `main`, e push.
 
 ## Notas
 
-- **Hash do commit:** o hash só existe depois do commit, então a task é marcada como `feita` dentro do próprio commit dela, e a coluna "Commit" é preenchida no commit da task seguinte (ou no fechamento, no caso da T4). Não usar `--amend` pra isso.
+- **Hash do commit:** o hash só existe depois do commit, então cada task aprovada gera dois commits: o da task (que já a marca como `feita`) e, logo em seguida, um `docs(demands): record TN commit hash` que preenche a coluna "Commit". Não usar `--amend` pra isso.
 - **TypeScript 7:** não atualizar, mesmo que o `npm` sugira. O motivo está na investigação.
 - **Explicações:** ao entregar cada task, explicar em poucas linhas o que for novidade pro Râmer em TypeScript, Vite ou Three.js (ver `knowledge/working-with-me.md`).
 - **Desvios:** se algo da spec não funcionar como escrito (uma opção de config que não existe, uma versão incompatível), parar e avisar em vez de improvisar.

@@ -9,7 +9,7 @@
 ## Git
 
 - Branch por demanda: `demand/NNN-short-name`.
-- Um commit por task aprovada.
+- Cada task aprovada gera um commit com o trabalho e, logo em seguida, um commit `docs(demands): record TN commit hash`, que anota o hash do primeiro na `tasks.md`.
 - Mensagens em inglês no formato Conventional Commits: `type(scope): description`.
   - Exemplos: `feat(render): add brightness-based character ramp`, `fix(input): stop camera drift on blur`, `chore(ci): deploy to pages on push`.
 - A `main` só recebe merge de demanda concluída ou commit de modo ajuste já testado.
