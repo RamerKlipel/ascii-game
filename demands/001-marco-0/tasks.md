@@ -5,8 +5,8 @@ Status: `pendente` | `em andamento` | `em revisão` | `feita`
 
 | Task | Descrição | Arquivos prováveis | Status | Commit |
 |---|---|---|---|---|
-| T1 | Esqueleto Vite + TypeScript, ainda sem Three.js | `package.json`, `package-lock.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `.nvmrc`, `src/main.ts` | feita | |
-| T2 | Cena Three.js com o cubo girando | `package.json`, `package-lock.json`, `src/main.ts` | pendente | |
+| T1 | Esqueleto Vite + TypeScript, ainda sem Three.js | `package.json`, `package-lock.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `.nvmrc`, `src/main.ts` | feita | `84dc246` |
+| T2 | Cena Three.js com o cubo girando | `package.json`, `package-lock.json`, `src/main.ts`, `vite.config.ts` | feita | |
 | T3 | ESLint + Prettier | `package.json`, `package-lock.json`, `eslint.config.js`, `.prettierrc`, `.prettierignore`, arquivos reformatados | pendente | |
 | T4 | Workflow de deploy no Pages + `assets/CREDITS.md` | `.github/workflows/deploy.yml`, `assets/CREDITS.md` | pendente | |
 
