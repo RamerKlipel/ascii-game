@@ -34,7 +34,7 @@ O fluxo usa sessões curtas: limpar a sessão (`/clear`) entre etapas não perde
 3. Implementa **só essa task**, na branch da demanda.
 4. Para e mostra: o que mudou, arquivos tocados, como testar no navegador.
 5. O Râmer revisa o diff. Se pedir mudança, ajusta e mostra de novo.
-6. Aprovado: **um commit**, task marcada como feita em `tasks.md` (com o hash do commit). Fim da sessão.
+6. Aprovado: commit da task (já marcada como `feita` em `tasks.md`) e, em seguida, um commit `docs(demands): record TN commit hash`. Fim da sessão.
 
 O Sonnet pode consultar o advisor quando travar numa decisão difícil. Se a task revelar que a spec está errada ou incompleta, **para e avisa** em vez de improvisar: a spec é corrigida primeiro.
 
