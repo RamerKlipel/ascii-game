@@ -7,7 +7,7 @@ Status: `pendente` | `em andamento` | `em revisão` | `feita`
 |---|---|---|---|---|
 | T1 | Esqueleto Vite + TypeScript, ainda sem Three.js | `package.json`, `package-lock.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `.nvmrc`, `src/main.ts` | feita | `84dc246` |
 | T2 | Cena Three.js com o cubo girando | `package.json`, `package-lock.json`, `src/main.ts`, `vite.config.ts` | feita | `a321bcb` |
-| T3 | ESLint + Prettier | `package.json`, `package-lock.json`, `eslint.config.js`, `.prettierrc`, `.prettierignore`, arquivos reformatados | feita | |
+| T3 | ESLint + Prettier | `package.json`, `package-lock.json`, `eslint.config.js`, `.prettierrc`, `.prettierignore`, arquivos reformatados | feita | `f99299d` |
 | T4 | Workflow de deploy no Pages + `assets/CREDITS.md` | `.github/workflows/deploy.yml`, `assets/CREDITS.md` | pendente | |
 
 Os detalhes de cada arquivo estão na spec (`spec.md`, seção "Como vai funcionar"). Abaixo, só o que cada task entrega e como testar.
