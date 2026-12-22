@@ -5,7 +5,7 @@ Status: `pendente` | `em andamento` | `em revisão` | `feita`
 
 | Task | Descrição | Arquivos prováveis | Status | Commit |
 |---|---|---|---|---|
-| T1 | Esqueleto Vite + TypeScript, ainda sem Three.js | `package.json`, `package-lock.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `.nvmrc`, `src/main.ts` | pendente | |
+| T1 | Esqueleto Vite + TypeScript, ainda sem Three.js | `package.json`, `package-lock.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `.nvmrc`, `src/main.ts` | feita | |
 | T2 | Cena Three.js com o cubo girando | `package.json`, `package-lock.json`, `src/main.ts` | pendente | |
 | T3 | ESLint + Prettier | `package.json`, `package-lock.json`, `eslint.config.js`, `.prettierrc`, `.prettierignore`, arquivos reformatados | pendente | |
 | T4 | Workflow de deploy no Pages + `assets/CREDITS.md` | `.github/workflows/deploy.yml`, `assets/CREDITS.md` | pendente | |
@@ -14,7 +14,7 @@ Os detalhes de cada arquivo estão na spec (`spec.md`, seção "Como vai funcion
 
 ### T1 — Esqueleto Vite + TypeScript
 
-- Instalar só `vite` e `typescript` (`~6.0.3`) como `devDependencies`, com `npm install -D`, pra gerar o `package-lock.json`.
+- Instalar só `vite`, `typescript` (`~6.0.3`) e `@types/node` como `devDependencies`, com `npm install -D`, pra gerar o `package-lock.json`.
 - `package.json` com `type`, `private`, `engines` e os scripts `dev`, `build` e `preview` da spec. Os scripts de lint e formatação ficam pra T3.
 - `index.html`, `vite.config.ts`, `tsconfig.json` e `.nvmrc` como na spec.
 - `src/main.ts` provisório: pega o `<canvas id="game">` (falhando com erro claro se não existir), ajusta o tamanho à janela e pinta o fundo de uma cor escura via canvas 2D. Serve só pra provar que o TS roda e é trocado na T2.

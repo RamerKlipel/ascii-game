@@ -34,6 +34,7 @@ Todas como `devDependencies`, exceto `three`, que é `dependencies`. As faixas f
 | `@types/three` | `^0.187.0` | Tipos do Three.js |
 | `vite` | `^8.4.4` | Servidor de desenvolvimento e build |
 | `typescript` | `~6.0.3` | `~` trava na série 6.0: o `typescript-eslint` ainda não aceita a 7 |
+| `@types/node` | `^26` | Os tipos do Vite usam os do Node; sem isso o `tsc` falha no `vite.config.ts` (decidido na T1) |
 | `eslint`, `@eslint/js` | `^10` | Lint |
 | `typescript-eslint` | `^8.76.0` | Regras de TypeScript, com checagem de tipos |
 | `eslint-config-prettier` | `^10.2.0` | Desliga as regras do ESLint que brigam com o Prettier |
@@ -57,7 +58,7 @@ O Vite só remove os tipos sem checá-los, por isso o `tsc --noEmit` vem antes n
 
 ### Arquivos
 
-- **`index.html`:** página mínima com `<canvas id="game">` e `<script type="module" src="/src/main.ts">`. CSS inline: fundo preto, sem margem, canvas ocupando a janela inteira.
+- **`index.html`:** página mínima com `<canvas id="game">` e `<script type="module" src="/src/main.ts">`. CSS inline: fundo preto, sem margem, canvas ocupando a janela inteira. Favicon vazio (`data:,`) pra evitar o 404 de `/favicon.ico`.
 - **`vite.config.ts`:** `base: '/ascii-game/'`.
 - **`tsconfig.json`:** `strict: true`, `noUncheckedIndexedAccess: true`, `target`/`module` `ESNext`, `moduleResolution: "bundler"`, `noEmit: true`, `types: ["vite/client"]`. Inclui `src` e `vite.config.ts`.
 - **`eslint.config.js`:** config flat com `@eslint/js` recomendado, `typescript-eslint` `recommendedTypeChecked` (com `parserOptions.projectService: true` e `tsconfigRootDir: import.meta.dirname`), `globals.browser` e `eslint-config-prettier` por último. Ignora `dist/`. Arquivos `*.js` (o próprio `eslint.config.js`) usam `tseslint.configs.disableTypeChecked`, porque não estão no `tsconfig`.
