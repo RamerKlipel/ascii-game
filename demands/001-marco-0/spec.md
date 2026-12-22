@@ -62,7 +62,7 @@ O Vite só remove os tipos sem checá-los, por isso o `tsc --noEmit` vem antes n
 - **`vite.config.ts`:** `base: '/ascii-game/'` e `build.chunkSizeWarningLimit: 600`, porque o Three.js sozinho passa um pouco dos 500 kB padrão (decidido na T2).
 - **`tsconfig.json`:** `strict: true`, `noUncheckedIndexedAccess: true`, `target`/`module` `ESNext`, `moduleResolution: "bundler"`, `noEmit: true`, `types: ["vite/client"]`. Inclui `src` e `vite.config.ts`.
 - **`eslint.config.js`:** config flat com `@eslint/js` recomendado, `typescript-eslint` `recommendedTypeChecked` (com `parserOptions.projectService: true` e `tsconfigRootDir: import.meta.dirname`), `globals.browser` e `eslint-config-prettier` por último. Ignora `dist/`. Arquivos `*.js` (o próprio `eslint.config.js`) usam `tseslint.configs.disableTypeChecked`, porque não estão no `tsconfig`.
-- **`.prettierrc`:** `singleQuote: true`, `semi: true`, `printWidth: 100`. Mais um **`.prettierignore`** com `dist`, `package-lock.json` e `*.md`: os docs são escritos à mão e o Prettier não deve reformatá-los.
+- **`.prettierrc`:** `singleQuote: true`, `semi: true`, `printWidth: 100`. Mais um **`.prettierignore`** com `dist`, `package-lock.json`, `*.md` e `.*/`: os docs são escritos à mão e o Prettier não deve reformatá-los, e os diretórios que começam com ponto guardam configuração de ferramentas, não código do jogo (decidido na T3).
 - **`.nvmrc`:** `26`.
 - **`src/main.ts`:**
   - cria `WebGLRenderer` no canvas, `PerspectiveCamera` e `Scene` com fundo escuro;

@@ -1,0 +1,6 @@
+dist
+package-lock.json
+# Docs are written by hand.
+*.md
+# Dot directories hold tool config, not game code.
+.*/
